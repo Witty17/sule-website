@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triumph Real Estate Ltd – Abuja | Land & Property Investment</title>
+
+    <!-- SEO Meta -->
+    <meta name="description" content="Triumph Real Estate Ltd – Delivering secure, high-value land and property investment across Abuja and Nigeria's fast-growing districts. Verified, affordable, flexible.">
+    <meta name="keywords" content="Triumph Real Estate, Abuja land, property investment Nigeria, buy land Abuja, real estate Nigeria, Asokoro">
+    <meta property="og:title" content="Triumph Real Estate Ltd – Abuja">
+    <meta property="og:description" content="Secure, high-value land and real estate investment opportunities across Abuja and its fast-growing districts.">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+
+    <style>
+    /* ══════════════════════════════════════════════
+       DESIGN TOKENS
+    ══════════════════════════════════════════════ */
+    :root {
+        --navy:         #0D1140;
+        --navy-mid:     #1B1E4B;
+        --navy-light:   #252B6E;
+        --navy-glow:    rgba(27,30,75,0.92);
+        --gold:         #C9A84C;
+        --gold-light:   #E2C47A;
+        --gold-pale:    #F5E6C8;
+        --gold-dark:    #9A7B2F;
+        --cream:        #FAF6EE;
+        --white:        #FFFFFF;
+        --text-body:    #3A3A5C;
+        --text-mid:     #6B6B8A;
+        --border-gold:  rgba(201,168,76,0.3);
+        --shadow-gold:  0 8px 40px rgba(201,168,76,0.20);
+        --shadow-navy:  0 20px 60px rgba(13,17,64,0.30);
+        --radius:       12px;
+        --radius-lg:    20px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+        font-family: 'Barlow', sans-serif;
+        color: var(--text-body);
+        background: var(--cream);
+        overflow-x: hidden;
+    }
+
+    /* ══════════════════════════════════════════════
+       UTILITY
+    ══════════════════════════════════════════════ */
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    .section-label {
+        display: inline-flex; align-items: center; gap: 10px;
+        font-family: 'Barlow Condensed', sans-serif;
+        font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em;
+        text-transform: uppercase; color: var(--gold);
+        margin-bottom: 14px;
+    }
+    .section-label::before {
+        content: ''; width: 28px; height: 2px; background: var(--gold);
+        border-radius: 2px;
+    }
+    .section-title {
+        font-family: 'Playfair Display', serif;
+        font-size: clamp(2rem, 4vw, 3rem);
+        font-weight: 700; line-height: 1.15;
+        color: var(--navy);
+    }
+    .section-title span { color: var(--gold); font-style: italic; }
+    .section-sub {
+        font-size: 1.05rem; line-height: 1.75; color: var(--text-mid);
+        max-width: 660px; margin-top: 14px;
+    }
+    .gold-line {
+        width: 56px; height: 3px;
+        background: linear-gradient(90deg, var(--gold), var(--gold-light));
+        border-radius: 3px; margin: 18px 0 28px;
+    }
+    .btn-primary {
+        display: inline-flex; align-items: center; gap: 8px;
+        background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+        color: var(--navy); font-weight: 700; font-size: 0.9rem;
+        padding: 14px 30px; border-radius: 999px;
+        border: none; cursor: pointer; text-decoration: none;
+        transition: all 0.3s ease; letter-spacing: 0.02em;
+        box-shadow: 0 4px 20px rgba(201,168,76,0.35);
+    }
+    .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(201,168,76,0.45); }
+    .btn-outline {
+        display: inline-flex; align-items: center; gap: 8px;
+        background: transparent; color: var(--white);
+        border: 2px solid rgba(255,255,255,0.5);
+        font-weight: 600; font-size: 0.9rem;
+        padding: 13px 28px; border-radius: 999px;
+        text-decoration: none; transition: all 0.3s ease;
+    }
+    .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+    .card {
+        background: var(--white); border-radius: var(--radius-lg);
+        box-shadow: 0 4px 24px rgba(13,17,64,0.08);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        overflow: hidden;
+    }
+    .card:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(13,17,64,0.15); }
+
+    /* ══════════════════════════════════════════════
+       HEADER / NAV
+    ══════════════════════════════════════════════ */
+    #site-header {
+        position: fixed; top: 0; left: 0; right: 0; z-index: 900;
+        padding: 0;
+        transition: all 0.4s ease;
+    }
+    #site-header.scrolled {
+        background: rgba(13,17,64,0.97);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 4px 30px rgba(0,0,0,0.3);
+    }
+    .nav-inner {
+        display: flex; align-items: center; justify-content: space-between;
+        padding: 18px 0;
+    }
+    .nav-logo img { height: 48px; width: auto; }
+    .nav-links {
+        display: flex; align-items: center; gap: 34px;
+        list-style: none;
+    }
+    .nav-links a {
+        color: rgba(255,255,255,0.85); text-decoration: none;
+        font-weight: 500; font-size: 0.9rem;
+        transition: color 0.25s ease; letter-spacing: 0.02em;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+        background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+        color: var(--navy) !important; font-weight: 700 !important;
+        padding: 10px 22px; border-radius: 999px;
+        box-shadow: 0 4px 16px rgba(201,168,76,0.3);
+    }
+    .nav-cta:hover { color: var(--navy) !important; }
+    .hamburger {
+        display: none; background: none; border: none;
+        color: var(--white); font-size: 1.5rem; cursor: pointer;
+    }
+    .mobile-nav {
+        display: none; background: var(--navy);
+        padding: 16px 24px 24px;
+    }
+    .mobile-nav.open { display: block; }
+    .mobile-nav a {
+        display: block; color: rgba(255,255,255,0.85);
+        text-decoration: none; padding: 10px 0;
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+        font-weight: 500;
+    }
+    .mobile-nav a:last-child { border: none; }
+    .mobile-nav a:hover { color: var(--gold); }
+
+    /* ══════════════════════════════════════════════
+       HERO
+    ══════════════════════════════════════════════ */
+    #hero {
+        min-height: 100vh;
+        background: var(--navy);
+        position: relative; overflow: hidden;
+        display: flex; align-items: center;
+    }
+    /* Geometric city-scape backdrop */
+    #hero::before {
+        content: '';
+        position: absolute; inset: 0;
+        background:
+            radial-gradient(ellipse 80% 60% at 70% 50%, rgba(37,43,110,0.8) 0%, transparent 70%),
+            radial-gradient(ellipse 50% 80% at 0% 100%, rgba(201,168,76,0.12) 0%, transparent 60%),
+            linear-gradient(160deg, #0D1140 0%, #1B1E4B 40%, #0D1140 100%);
+    }
+    /* Building silhouettes (pure CSS) */
+    .hero-skyline {
+        position: absolute; bottom: 0; left: 0; right: 0;
+        height: 55%;
+        background:
+            /* Wide building left */
+            linear-gradient(to top, rgba(255,255,255,0.04) 0%, transparent 100%);
+        mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 400'%3E%3Crect x='0' y='180' width='80' height='220'/%3E%3Crect x='20' y='100' width='40' height='300'/%3E%3Crect x='90' y='220' width='60' height='180'/%3E%3Crect x='160' y='140' width='50' height='260'/%3E%3Crect x='180' y='60' width='20' height='340'/%3E%3Crect x='220' y='200' width='90' height='200'/%3E%3Crect x='240' y='120' width='50' height='280'/%3E%3Crect x='320' y='160' width='70' height='240'/%3E%3Crect x='340' y='80' width='30' height='320'/%3E%3Crect x='400' y='190' width='80' height='210'/%3E%3Crect x='500' y='150' width='60' height='250'/%3E%3Crect x='520' y='50' width='20' height='350'/%3E%3Crect x='570' y='200' width='100' height='200'/%3E%3Crect x='590' y='130' width='60' height='270'/%3E%3Crect x='680' y='170' width='80' height='230'/%3E%3Crect x='700' y='90' width='35' height='310'/%3E%3Crect x='780' y='210' width='70' height='190'/%3E%3Crect x='860' y='155' width='55' height='245'/%3E%3Crect x='880' y='70' width='25' height='330'/%3E%3Crect x='930' y='195' width='90' height='205'/%3E%3Crect x='1030' y='165' width='65' height='235'/%3E%3Crect x='1050' y='85' width='30' height='315'/%3E%3Crect x='1110' y='220' width='80' height='180'/%3E%3Crect x='1200' y='150' width='60' height='250'/%3E%3Crect x='1220' y='60' width='25' height='340'/%3E%3Crect x='1280' y='190' width='80' height='210'/%3E%3Crect x='1360' y='200' width='80' height='200'/%3E%3C/svg%3E");
+        mask-size: cover; mask-repeat: no-repeat; mask-position: bottom;
+        -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 400'%3E%3Crect x='0' y='180' width='80' height='220'/%3E%3Crect x='20' y='100' width='40' height='300'/%3E%3Crect x='90' y='220' width='60' height='180'/%3E%3Crect x='160' y='140' width='50' height='260'/%3E%3Crect x='180' y='60' width='20' height='340'/%3E%3Crect x='220' y='200' width='90' height='200'/%3E%3Crect x='240' y='120' width='50' height='280'/%3E%3Crect x='320' y='160' width='70' height='240'/%3E%3Crect x='340' y='80' width='30' height='320'/%3E%3Crect x='400' y='190' width='80' height='210'/%3E%3Crect x='500' y='150' width='60' height='250'/%3E%3Crect x='520' y='50' width='20' height='350'/%3E%3Crect x='570' y='200' width='100' height='200'/%3E%3Crect x='590' y='130' width='60' height='270'/%3E%3Crect x='680' y='170' width='80' height='230'/%3E%3Crect x='700' y='90' width='35' height='310'/%3E%3Crect x='780' y='210' width='70' height='190'/%3E%3Crect x='860' y='155' width='55' height='245'/%3E%3Crect x='880' y='70' width='25' height='330'/%3E%3Crect x='930' y='195' width='90' height='205'/%3E%3Crect x='1030' y='165' width='65' height='235'/%3E%3Crect x='1050' y='85' width='30' height='315'/%3E%3Crect x='1110' y='220' width='80' height='180'/%3E%3Crect x='1200' y='150' width='60' height='250'/%3E%3Crect x='1220' y='60' width='25' height='340'/%3E%3Crect x='1280' y='190' width='80' height='210'/%3E%3Crect x='1360' y='200' width='80' height='200'/%3E%3C/svg%3E");
+        -webkit-mask-size: cover;
+        pointer-events: none;
+    }
+    /* Gold accent diagonal stripe */
+    #hero::after {
+        content: '';
+        position: absolute; top: 0; right: -100px;
+        width: 420px; height: 100%;
+        background: linear-gradient(135deg, transparent 40%, rgba(201,168,76,0.05) 60%, rgba(201,168,76,0.10) 100%);
+        pointer-events: none;
+    }
+    .hero-content {
+        position: relative; z-index: 2;
+        padding: 120px 0 80px;
+    }
+    .hero-tag {
+        display: inline-flex; align-items: center; gap: 10px;
+        background: rgba(201,168,76,0.12); border: 1px solid var(--border-gold);
+        color: var(--gold-light); font-size: 0.78rem; font-weight: 600;
+        letter-spacing: 0.16em; text-transform: uppercase;
+        padding: 8px 18px; border-radius: 999px;
+        margin-bottom: 28px;
+    }
+    .hero-tag i { font-size: 0.7rem; }
+    .hero-title {
+        font-family: 'Playfair Display', serif;
+        font-size: clamp(2.6rem, 6vw, 4.8rem);
+        font-weight: 900; line-height: 1.1;
+        color: var(--white); margin-bottom: 24px;
+        max-width: 780px;
+    }
+    .hero-title .gold-word { color: var(--gold); font-style: italic; }
+    .hero-sub {
+        font-size: 1.08rem; line-height: 1.75;
+        color: rgba(255,255,255,0.72);
+        max-width: 560px; margin-bottom: 42px;
+        font-weight: 300;
+    }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+    /* Stats ribbon */
+    .hero-stats {
+        display: grid; grid-template-columns: repeat(3, 1fr);
+        gap: 1px; margin-top: 70px;
+        background: rgba(255,255,255,0.08); border-radius: var(--radius);
+        overflow: hidden; max-width: 580px;
+    }
+    .hero-stat {
+        background: rgba(13,17,64,0.6); backdrop-filter: blur(8px);
+        padding: 22px 24px; text-align: center;
+    }
+    .hero-stat-num {
+        font-family: 'Playfair Display', serif;
+        font-size: 2rem; font-weight: 700; color: var(--gold);
+        display: block;
+    }
+    .hero-stat-label {
+        font-size: 0.72rem; color: rgba(255,255,255,0.55);
+        text-transform: uppercase; letter-spacing: 0.1em;
+        margin-top: 4px; display: block;
+    }
+
+    /* ══════════════════════════════════════════════
+       ABOUT
+    ══════════════════════════════════════════════ */
+    #about { padding: 100px 0; background: var(--cream); }
+    .about-grid {
+        display: grid; grid-template-columns: 1fr 1fr;
+        gap: 64px; align-items: center;
+    }
+    .about-quote {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.65rem; font-style: italic;
+        color: var(--navy); line-height: 1.55;
+        border-left: 4px solid var(--gold);
+        padding-left: 24px; margin-bottom: 30px;
+    }
+    .about-text { font-size: 1rem; line-height: 1.8; color: var(--text-body); }
+    .about-badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+    .badge {
+        background: var(--navy); color: var(--gold);
+        font-size: 0.75rem; font-weight: 600;
+        padding: 6px 16px; border-radius: 999px;
+        letter-spacing: 0.04em;
+    }
+    /* Visual panel */
+    .about-visual {
+        display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+    }
+    .about-visual-card {
+        border-radius: var(--radius); overflow: hidden;
+        background: var(--navy-mid);
+        position: relative;
+    }
+    .about-visual-card:first-child { grid-row: 1 / 3; }
+    .about-img-placeholder {
+        width: 100%; height: 100%; min-height: 160px;
+        display: flex; flex-direction: column;
+        align-items: center; justify-content: center;
+        gap: 12px;
+        background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+        border: 2px dashed rgba(201,168,76,0.25);
+        color: rgba(255,255,255,0.4); font-size: 0.75rem;
+        text-align: center; padding: 20px;
+        cursor: pointer; transition: all 0.3s ease;
+    }
+    .about-img-placeholder:first-child { min-height: 340px; }
+    .about-img-placeholder:hover {
+        border-color: var(--gold);
+        background: linear-gradient(135deg, var(--navy-mid), var(--navy-light));
+    }
+    .about-img-placeholder i { font-size: 2rem; color: var(--gold); opacity: 0.6; }
+    .about-img-placeholder span { opacity: 0.6; line-height: 1.4; }
+
+    /* ══════════════════════════════════════════════
+       MISSION & VISION
+    ══════════════════════════════════════════════ */
+    #mission {
+        padding: 90px 0;
+        background: linear-gradient(160deg, var(--navy) 0%, var(--navy-mid) 50%, var(--navy-light) 100%);
+        position: relative; overflow: hidden;
+    }
+    #mission::before {
+        content: '';
+        position: absolute; top: -150px; right: -150px;
+        width: 500px; height: 500px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 70%);
+        pointer-events: none;
+    }
+    .mv-grid {
+        display: grid; grid-template-columns: 1fr 1fr; gap: 32px;
+        position: relative; z-index: 1;
+    }
+    .mv-card {
+        background: rgba(255,255,255,0.04);
+        border: 1px solid rgba(201,168,76,0.2);
+        border-radius: var(--radius-lg); padding: 40px;
+        transition: all 0.3s ease;
+    }
+    .mv-card:hover {
+        background: rgba(255,255,255,0.07);
+        border-color: rgba(201,168,76,0.45);
+        transform: translateY(-4px);
+    }
+    .mv-icon {
+        width: 52px; height: 52px;
+        background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+        border-radius: 12px; display: flex;
+        align-items: center; justify-content: center;
+        font-size: 1.3rem; color: var(--navy);
+        margin-bottom: 20px;
+    }
+    .mv-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.6rem; font-weight: 700;
+        color: var(--white); margin-bottom: 16px;
+    }
+    .mv-text { color: rgba(255,255,255,0.68); line-height: 1.8; font-size: 0.97rem; }
+    .mission-header { text-align: center; margin-bottom: 56px; }
+    .mission-header .section-title { color: var(--white); }
+
+    /* ══════════════════════════════════════════════
+       WHY US
+    ══════════════════════════════════════════════ */
+    #why-us { padding: 90px 0; background: var(--white); }
+    .why-grid {
+        display: grid; grid-template-columns: repeat(3, 1fr);
+        gap: 24px; margin-top: 48px;
+    }
+    .why-card {
+        padding: 36px 28px; border-radius: var(--radius-lg);
+        border: 1.5px solid #E8E8F0;
+        background: var(--white);
+        transition: all 0.3s ease;
+        position: relative; overflow: hidden;
+    }
+    .why-card::after {
+        content: '';
+        position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+        background: linear-gradient(90deg, var(--gold), var(--gold-light));
+        transform: scaleX(0); transform-origin: left;
+        transition: transform 0.3s ease;
+    }
+    .why-card:hover { border-color: transparent; box-shadow: var(--shadow-gold); transform: translateY(-5px); }
+    .why-card:hover::after { transform: scaleX(1); }
+    .why-icon {
+        width: 56px; height: 56px; border-radius: 14px;
+        background: var(--gold-pale); display: flex;
+        align-items: center; justify-content: center;
+        font-size: 1.4rem; color: var(--gold-dark);
+        margin-bottom: 20px;
+    }
+    .why-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.15rem; font-weight: 700;
+        color: var(--navy); margin-bottom: 10px;
+    }
+    .why-text { font-size: 0.92rem; line-height: 1.75; color: var(--text-mid); }
+
+    /* ══════════════════════════════════════════════
+       PROPERTIES / LISTINGS
+    ══════════════════════════════════════════════ */
+    #properties { padding: 90px 0; background: var(--cream); }
+    .prop-grid {
+        display: grid; grid-template-columns: repeat(3, 1fr);
+        gap: 28px; margin-top: 48px;
+    }
+    .prop-card { border-radius: var(--radius-lg); overflow: hidden; background: var(--white); box-shadow: 0 4px 20px rgba(13,17,64,0.08); transition: all 0.35s ease; }
+    .prop-card:hover { transform: translateY(-8px); box-shadow: 0 24px 56px rgba(13,17,64,0.16); }
+    .prop-img {
+        width: 100%; height: 220px;
+        background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+        display: flex; flex-direction: column;
+        align-items: center; justify-content: center;
+        gap: 12px; cursor: pointer;
+        border: none; position: relative; overflow: hidden;
+        transition: all 0.3s ease;
+    }
+    .prop-img::before {
+        content: '';
+        position: absolute; inset: 0;
+        background: linear-gradient(160deg, var(--navy-mid), var(--navy-light));
+        opacity: 0.9;
+    }
+    .prop-img-inner { position: relative; z-index: 1; text-align: center; }
+    .prop-img i { font-size: 2.5rem; color: var(--gold); opacity: 0.7; display: block; margin-bottom: 10px; }
+    .prop-img-label { color: rgba(255,255,255,0.5); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; }
+    .prop-img:hover::before { opacity: 0.7; }
+    .prop-img-tag {
+        position: absolute; top: 14px; left: 14px; z-index: 2;
+        background: var(--gold); color: var(--navy);
+        font-size: 0.65rem; font-weight: 700;
+        padding: 4px 12px; border-radius: 999px;
+        text-transform: uppercase; letter-spacing: 0.08em;
+    }
+    .prop-body { padding: 24px; }
+    .prop-location {
+        font-size: 0.75rem; color: var(--gold);
+        font-weight: 600; text-transform: uppercase;
+        letter-spacing: 0.1em; margin-bottom: 8px;
+        display: flex; align-items: center; gap: 5px;
+    }
+    .prop-name {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.2rem; font-weight: 700;
+        color: var(--navy); margin-bottom: 10px;
+    }
+    .prop-desc { font-size: 0.87rem; color: var(--text-mid); line-height: 1.65; margin-bottom: 18px; }
+    .prop-feats {
+        display: flex; gap: 10px; flex-wrap: wrap;
+        margin-bottom: 18px;
+    }
+    .prop-feat {
+        background: var(--gold-pale); color: var(--gold-dark);
+        font-size: 0.7rem; font-weight: 600;
+        padding: 4px 12px; border-radius: 999px;
+    }
+    .prop-action {
+        display: flex; align-items: center; justify-content: space-between;
+        border-top: 1px solid #F0F0F8; padding-top: 16px;
+    }
+    .prop-cta {
+        font-size: 0.82rem; font-weight: 700; color: var(--navy);
+        text-decoration: none; display: flex; align-items: center; gap: 5px;
+        transition: color 0.2s;
+    }
+    .prop-cta:hover { color: var(--gold); }
+    .prop-status {
+        font-size: 0.7rem; padding: 3px 10px; border-radius: 999px;
+        font-weight: 600;
+    }
+    .prop-status.available { background: #E8FAF0; color: #1A7A4A; }
+    .prop-status.selling { background: #FFF3CD; color: #856404; }
+
+    /* Flyer / Ad placeholder row */
+    .flyer-grid {
+        display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 32px;
+    }
+    .flyer-card {
+        background: linear-gradient(135deg, var(--navy), var(--navy-light));
+        border-radius: var(--radius-lg); padding: 0;
+        height: 200px; display: flex;
+        align-items: center; justify-content: center;
+        border: 2px dashed rgba(201,168,76,0.3);
+        cursor: pointer; transition: all 0.3s ease;
+        position: relative; overflow: hidden;
+    }
+    .flyer-card::before {
+        content: '';
+        position: absolute; inset: 0;
+        background: linear-gradient(135deg, rgba(201,168,76,0.03), rgba(201,168,76,0.08));
+    }
+    .flyer-card:hover { border-color: var(--gold); }
+    .flyer-inner { position: relative; z-index: 1; text-align: center; }
+    .flyer-inner i { font-size: 2rem; color: var(--gold); opacity: 0.6; display: block; margin-bottom: 8px; }
+    .flyer-inner p { color: rgba(255,255,255,0.45); font-size: 0.78rem; letter-spacing: 0.06em; }
+    .flyer-inner strong { color: rgba(255,255,255,0.7); display: block; margin-bottom: 4px; font-size: 0.85rem; }
+
+    /* ══════════════════════════════════════════════
+       ASSOCIATES
+    ══════════════════════════════════════════════ */
+    #associates {
+        padding: 80px 0;
+        background: var(--white);
+    }
+    .associates-header { text-align: center; margin-bottom: 52px; }
+    .associates-grid {
+        display: grid; grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+    .assoc-card {
+        background: var(--cream); border-radius: var(--radius);
+        padding: 30px 20px; text-align: center;
+        border: 1.5px solid #EBEBF5;
+        transition: all 0.3s ease; cursor: default;
+    }
+    .assoc-card:hover {
+        border-color: var(--gold);
+        background: var(--white);
+        box-shadow: var(--shadow-gold);
+        transform: translateY(-4px);
+    }
+    .assoc-icon {
+        width: 52px; height: 52px;
+        background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+        border-radius: 50%;
+        display: flex; align-items: center; justify-content: center;
+        margin: 0 auto 14px;
+        font-size: 1.2rem; color: var(--gold);
+    }
+    .assoc-name {
+        font-family: 'Barlow Condensed', sans-serif;
+        font-size: 1rem; font-weight: 700;
+        color: var(--navy); text-transform: uppercase;
+        letter-spacing: 0.04em;
+    }
+    .assoc-tag { font-size: 0.72rem; color: var(--text-mid); margin-top: 4px; }
+
+    /* ══════════════════════════════════════════════
+       CONTACT
+    ══════════════════════════════════════════════ */
+    #contact {
+        padding: 90px 0;
+        background: linear-gradient(160deg, var(--navy) 0%, var(--navy-mid) 100%);
+        position: relative; overflow: hidden;
+    }
+    #contact::after {
+        content: '';
+        position: absolute; bottom: -200px; left: 50%;
+        transform: translateX(-50%);
+        width: 600px; height: 400px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(201,168,76,0.07) 0%, transparent 70%);
+        pointer-events: none;
+    }
+    .contact-grid {
+        display: grid; grid-template-columns: 1fr 1fr; gap: 64px;
+        align-items: start; position: relative; z-index: 1;
+    }
+    .contact-header .section-title { color: var(--white); }
+    .contact-info { margin-top: 36px; display: flex; flex-direction: column; gap: 20px; }
+    .contact-item {
+        display: flex; align-items: flex-start; gap: 16px;
+    }
+    .contact-item-icon {
+        width: 44px; height: 44px; border-radius: 10px; flex-shrink: 0;
+        background: rgba(201,168,76,0.12); border: 1px solid var(--border-gold);
+        display: flex; align-items: center; justify-content: center;
+        font-size: 1rem; color: var(--gold);
+    }
+    .contact-item-body { }
+    .contact-item-label { font-size: 0.7rem; color: rgba(255,255,255,0.45); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 4px; }
+    .contact-item-val { color: rgba(255,255,255,0.9); font-size: 0.95rem; font-weight: 500; text-decoration: none; transition: color 0.2s; }
+    .contact-item-val:hover { color: var(--gold); }
+    .social-row { display: flex; gap: 12px; margin-top: 32px; }
+    .social-btn {
+        width: 44px; height: 44px; border-radius: 50%;
+        border: 1px solid var(--border-gold);
+        background: rgba(255,255,255,0.05);
+        display: flex; align-items: center; justify-content: center;
+        color: rgba(255,255,255,0.7); font-size: 1rem;
+        text-decoration: none; transition: all 0.25s ease;
+    }
+    .social-btn:hover { background: var(--gold); color: var(--navy); border-color: var(--gold); }
+
+    /* Contact Form */
+    .contact-form {
+        background: rgba(255,255,255,0.05);
+        border: 1px solid rgba(201,168,76,0.2);
+        border-radius: var(--radius-lg); padding: 36px;
+    }
+    .form-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.4rem; color: var(--white);
+        margin-bottom: 24px;
+    }
+    .form-group { margin-bottom: 18px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .form-group label {
+        display: block; font-size: 0.75rem;
+        color: rgba(255,255,255,0.55); text-transform: uppercase;
+        letter-spacing: 0.08em; margin-bottom: 7px; font-weight: 600;
+    }
+    .form-group input, .form-group select, .form-group textarea {
+        width: 100%; background: rgba(255,255,255,0.07);
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 8px; padding: 12px 16px;
+        color: var(--white); font-family: 'Barlow', sans-serif;
+        font-size: 0.93rem; outline: none;
+        transition: border-color 0.25s ease;
+    }
+    .form-group input::placeholder,
+    .form-group textarea::placeholder { color: rgba(255,255,255,0.3); }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus { border-color: var(--gold); }
+    .form-group select { background-color: #1B1E4B; cursor: pointer; }
+    .form-group textarea { resize: none; min-height: 100px; }
+    .form-submit {
+        width: 100%; padding: 14px;
+        background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+        color: var(--navy); font-weight: 700; font-size: 0.95rem;
+        border: none; border-radius: 999px; cursor: pointer;
+        transition: all 0.3s ease; font-family: 'Barlow', sans-serif;
+        letter-spacing: 0.03em;
+    }
+    .form-submit:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(201,168,76,0.4); }
+
+    /* ══════════════════════════════════════════════
+       FOOTER
+    ══════════════════════════════════════════════ */
+    footer {
+        background: #080B28;
+        color: rgba(255,255,255,0.55);
+        padding: 56px 0 0;
+    }
+    .footer-grid {
+        display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: 40px; padding-bottom: 48px;
+    }
+    .footer-brand img { height: 44px; margin-bottom: 18px; }
+    .footer-brand p { font-size: 0.88rem; line-height: 1.75; max-width: 280px; }
+    .footer-col h4 {
+        color: var(--gold); font-size: 0.75rem; font-weight: 700;
+        text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 18px;
+    }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul a {
+        color: rgba(255,255,255,0.55); text-decoration: none;
+        font-size: 0.88rem; transition: color 0.2s;
+    }
+    .footer-col ul a:hover { color: var(--gold); }
+    .footer-bottom {
+        border-top: 1px solid rgba(255,255,255,0.06);
+        padding: 20px 0; text-align: center;
+        font-size: 0.8rem;
+    }
+    .footer-bottom span { color: var(--gold); }
+
+    /* ══════════════════════════════════════════════
+       WHATSAPP FLOAT
+    ══════════════════════════════════════════════ */
+    #wa-float {
+        position: fixed; bottom: 28px; right: 28px; z-index: 9999;
+    }
+    .wa-menu {
+        display: none; margin-bottom: 12px;
+        flex-direction: column; gap: 8px; align-items: flex-end;
+    }
+    .wa-menu.open { display: flex; }
+    .wa-menu-item {
+        display: flex; align-items: center; gap: 10px;
+        background: var(--white); color: var(--navy);
+        text-decoration: none; padding: 10px 18px 10px 14px;
+        border-radius: 999px; font-size: 0.85rem; font-weight: 600;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        transition: all 0.25s ease;
+        white-space: nowrap;
+    }
+    .wa-menu-item:hover { background: var(--navy); color: var(--white); box-shadow: 0 8px 30px rgba(0,0,0,0.25); }
+    .wa-menu-item i { font-size: 1.1rem; }
+    .wa-menu-item .fab { color: #25D366; }
+    .wa-btn {
+        width: 58px; height: 58px; border-radius: 50%;
+        background: #25D366; color: var(--white);
+        border: none; cursor: pointer; display: flex;
+        align-items: center; justify-content: center;
+        font-size: 1.6rem; box-shadow: 0 6px 24px rgba(37,211,102,0.4);
+        animation: wa-pulse 2s ease-in-out infinite;
+        transition: all 0.25s ease;
+    }
+    .wa-btn:hover { transform: scale(1.08); }
+    @keyframes wa-pulse {
+        0%, 100% { box-shadow: 0 6px 24px rgba(37,211,102,0.4); }
+        50% { box-shadow: 0 6px 36px rgba(37,211,102,0.65); }
+    }
+
+    /* ══════════════════════════════════════════════
+       RESPONSIVE
+    ══════════════════════════════════════════════ */
+    @media (max-width: 1024px) {
+        .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+        .associates-grid { grid-template-columns: repeat(2, 1fr); }
+        .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+        .nav-links, .nav-cta-desktop { display: none; }
+        .hamburger { display: block; }
+        .why-grid, .prop-grid { grid-template-columns: 1fr; }
+        .mv-grid { grid-template-columns: 1fr; }
+        .flyer-grid { grid-template-columns: 1fr; }
+        .form-row { grid-template-columns: 1fr; }
+        .hero-stats { grid-template-columns: 1fr; max-width: 240px; }
+        .footer-grid { grid-template-columns: 1fr; }
+        .associates-grid { grid-template-columns: 1fr 1fr; }
+        .about-visual { grid-template-columns: 1fr; }
+        .about-visual-card:first-child { grid-row: unset; }
+    }
+    @media (max-width: 480px) {
+        .associates-grid { grid-template-columns: 1fr; }
+    }
+    </style>
+</head>
+
+<body>
+
+<!-- ══════════════════════════════════════
+     HEADER / NAV
+══════════════════════════════════════ -->
+<header id="site-header">
+    <div class="container">
+        <nav class="nav-inner">
+            <a href="#hero" class="nav-logo">
+                <img src="logo_header.png" alt="Triumph Real Estate Ltd">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#mission">Mission & Vision</a></li>
+                <li><a href="#properties">Properties</a></li>
+                <li><a href="#associates">Associates</a></li>
+                <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="#about">About</a>
+        <a href="#mission">Mission & Vision</a>
+        <a href="#properties">Properties</a>
+        <a href="#associates">Associates</a>
+        <a href="#contact">Contact Us</a>
+    </div>
+</header>
+
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section id="hero">
+    <div class="hero-skyline"></div>
+    <div class="container hero-content">
+        <div class="hero-tag">
+            <i class="fas fa-map-marker-alt"></i>
+            Abuja, Nigeria &nbsp;·&nbsp; Verified Properties
+        </div>
+        <h1 class="hero-title">
+            Build Your Wealth<br>Through <span class="gold-word">Land Ownership</span><br>in Abuja
+        </h1>
+        <p class="hero-sub">
+            Secure, high-value land and real estate investment opportunities across Abuja and its fast-growing districts — verified, affordable, and flexible.
+        </p>
+        <div class="hero-actions">
+            <a href="#properties" class="btn-primary">
+                <i class="fas fa-home"></i> View Properties
+            </a>
+            <a href="#contact" class="btn-outline">
+                <i class="fas fa-phone-alt"></i> Speak with Us
+            </a>
+        </div>
+        <div class="hero-stats">
+            <div class="hero-stat">
+                <span class="hero-stat-num">50+</span>
+                <span class="hero-stat-label">Plots Sold</span>
+            </div>
+            <div class="hero-stat">
+                <span class="hero-stat-num">100%</span>
+                <span class="hero-stat-label">Verified Titles</span>
+            </div>
+            <div class="hero-stat">
+                <span class="hero-stat-num">4+</span>
+                <span class="hero-stat-label">Districts</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     ABOUT
+══════════════════════════════════════ -->
+<section id="about">
+    <div class="container">
+        <div class="about-grid">
+            <!-- Text -->
+            <div>
+                <span class="section-label">About Triumph</span>
+                <h2 class="section-title">A Forward-Thinking<br><span>Property Company</span></h2>
+                <div class="gold-line"></div>
+                <p class="about-quote">
+                    "Verified, affordable, and flexible property solutions — built for Nigeria's future."
+                </p>
+                <p class="about-text">
+                    Triumph Real Estate Ltd is a forward-thinking property company committed to delivering secure, high-value land and real estate investment opportunities across Abuja and its fast-growing districts. We specialize in identifying strategic locations with strong appreciation potential, providing our clients with verified, affordable, and flexible property solutions.
+                </p>
+                <div class="about-badges">
+                    <span class="badge">✓ Verified Documents</span>
+                    <span class="badge">✓ Flexible Payment</span>
+                    <span class="badge">✓ Abuja Based</span>
+                    <span class="badge">✓ Transparent Dealings</span>
+                    <span class="badge">✓ Trusted Network</span>
+                </div>
+            </div>
+            <!-- Visual placeholder grid -->
+            <div class="about-visual" style="display:block;">
+                <div class="about-visual-card" style="border-radius:16px; overflow:hidden; box-shadow:0 8px 40px rgba(13,17,64,0.18);">
+                    <img src="showcase.jpg" alt="Palm Star Manor – Asokoro 2, Abuja"
+                         style="width:100%; height:auto; display:block; object-fit:cover;">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     MISSION & VISION
+══════════════════════════════════════ -->
+<section id="mission">
+    <div class="container">
+        <div class="mission-header">
+            <span class="section-label" style="color:var(--gold-light);">Our Purpose</span>
+            <h2 class="section-title" style="color:var(--white);">Mission & <span>Vision</span></h2>
+        </div>
+        <div class="mv-grid">
+            <div class="mv-card">
+                <div class="mv-icon"><i class="fas fa-bullseye"></i></div>
+                <h3 class="mv-title">Our Mission</h3>
+                <p class="mv-text">
+                    To simplify real estate, investment, and energy while helping individuals and businesses build long-term wealth through land ownership. With integrity, transparency, and customer satisfaction at our core, Triumph Real Estate Ltd is positioned to become a trusted leader in Nigeria's property market.
+                </p>
+            </div>
+            <div class="mv-card">
+                <div class="mv-icon"><i class="fas fa-eye"></i></div>
+                <h3 class="mv-title">Our Vision</h3>
+                <p class="mv-text">
+                    To lead the transformation of real estate investment in Nigeria by creating opportunities that empower people to build wealth, secure their future, and achieve financial independence through property ownership.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     WHY CHOOSE US
+══════════════════════════════════════ -->
+<section id="why-us">
+    <div class="container">
+        <span class="section-label">Why Triumph</span>
+        <h2 class="section-title">Built on <span>Integrity</span> & Trust</h2>
+        <div class="gold-line"></div>
+        <div class="why-grid">
+            <div class="why-card">
+                <div class="why-icon"><i class="fas fa-file-certificate"></i></div>
+                <h4 class="why-title">Verified Land Documents</h4>
+                <p class="why-text">Every property comes with thorough title verification. No surprises, no encumbrances — just clean, legal ownership you can trust.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon"><i class="fas fa-map-marked-alt"></i></div>
+                <h4 class="why-title">Strategic Locations</h4>
+                <p class="why-text">We identify high-appreciation zones across Abuja and its satellite districts — giving your investment maximum growth potential.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon"><i class="fas fa-coins"></i></div>
+                <h4 class="why-title">Flexible Payment Plans</h4>
+                <p class="why-text">Outright purchase or installment — we structure payments that fit your income, making property ownership accessible to more Nigerians.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon"><i class="fas fa-handshake"></i></div>
+                <h4 class="why-title">Transparent Transactions</h4>
+                <p class="why-text">No hidden charges. All costs are disclosed upfront. We walk with you through every step from inspection to allocation.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+                <h4 class="why-title">Secure Investments</h4>
+                <p class="why-text">Land is the safest store of value. We ensure every client's investment is protected through proper documentation and due diligence.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon"><i class="fas fa-headset"></i></div>
+                <h4 class="why-title">Dedicated Client Support</h4>
+                <p class="why-text">Our team is available before, during, and after your purchase. Your satisfaction is our long-term commitment, not just a closing deal.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     PROPERTIES / LISTINGS
+══════════════════════════════════════ -->
+<section id="properties">
+    <div class="container">
+        <span class="section-label">Our Offerings</span>
+        <h2 class="section-title">Featured <span>Properties</span></h2>
+        <p class="section-sub">Placeholder listings — replace these cards with your actual available lands, estates, and property packages.</p>
+        <div class="gold-line"></div>
+
+        <!-- Property Cards -->
+        <div class="prop-grid">
+            <!-- Property 1: Stabug Golf Resort Price Alert -->
+            <div class="prop-card" style="position:relative;">
+                <div style="overflow:hidden; line-height:0;">
+                    <span class="prop-img-tag" style="position:absolute; top:14px; left:14px; z-index:2;">Price Alert</span>
+                    <img src="price_alert1.jpg" alt="Stabug Golf Resort – General Price Review"
+                         style="width:100%; height:auto; display:block; transition:transform 0.4s ease;"
+                         onmouseover="this.style.transform='scale(1.03)'"
+                         onmouseout="this.style.transform='scale(1)'">
+                </div>
+                <div class="prop-body">
+                    <p class="prop-location"><i class="fas fa-map-marker-alt"></i> Karshi, Abuja</p>
+                    <h3 class="prop-name">Stabug Golf Resort Estate</h3>
+                    <p class="prop-desc">General price review — 30% increase effective 1st May 2026. Act now to secure current pricing before the deadline.</p>
+                    <div class="prop-feats">
+                        <span class="prop-feat">250–1000 sqm</span>
+                        <span class="prop-feat">Govt Approved</span>
+                        <span class="prop-feat">Price Alert</span>
+                    </div>
+                    <div class="prop-action">
+                        <a href="#contact" class="prop-cta">Enquire Now <i class="fas fa-arrow-right"></i></a>
+                        <span class="prop-status selling">Price Increase Soon</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 2: Stabug Golf Resort Promo -->
+            <div class="prop-card" style="position:relative;">
+                <div style="overflow:hidden; line-height:0;">
+                    <span class="prop-img-tag" style="position:absolute; top:14px; left:14px; z-index:2;">Buy Now</span>
+                    <img src="price_alert2.jpg" alt="Stabug Golf Resort Estate – Karshi Abuja"
+                         style="width:100%; height:auto; display:block; transition:transform 0.4s ease;"
+                         onmouseover="this.style.transform='scale(1.03)'"
+                         onmouseout="this.style.transform='scale(1)'">
+                </div>
+                <div class="prop-body">
+                    <p class="prop-location"><i class="fas fa-map-marker-alt"></i> Karshi, Abuja</p>
+                    <h3 class="prop-name">Stabug Golf Resort Estate</h3>
+                    <p class="prop-desc">Buy before 1st May 2026 and save 30%. Premium plots near Greenhouse Resort by Civil Defence Estate — limited availability.</p>
+                    <div class="prop-feats">
+                        <span class="prop-feat">From ₦2.5M</span>
+                        <span class="prop-feat">Flexible Pay</span>
+                        <span class="prop-feat">Govt Title</span>
+                    </div>
+                    <div class="prop-action">
+                        <a href="#contact" class="prop-cta">Enquire Now <i class="fas fa-arrow-right"></i></a>
+                        <span class="prop-status selling">Price Increase Soon</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 3: RESERVED FOR FUTURE UPLOAD -->
+            <div class="prop-card" style="border: 2px dashed rgba(201,168,76,0.35); background: linear-gradient(135deg, #0D1140 0%, #1B1E4B 100%);">
+                <div style="height:260px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; padding:20px; text-align:center;">
+                    <i class="fas fa-plus-circle" style="font-size:2.5rem; color:rgba(201,168,76,0.5);"></i>
+                    <p style="color:rgba(255,255,255,0.5); font-size:0.82rem; line-height:1.6; letter-spacing:0.04em;">
+                        <strong style="color:rgba(201,168,76,0.7); display:block; margin-bottom:4px;">New Listing Coming Soon</strong>
+                        Upload your next property flyer here
+                    </p>
+                </div>
+                <div class="prop-body">
+                    <p class="prop-location" style="color:rgba(201,168,76,0.6);"><i class="fas fa-map-marker-alt"></i> Location TBA</p>
+                    <h3 class="prop-name" style="color:rgba(255,255,255,0.5);">Next Property Listing</h3>
+                    <p class="prop-desc" style="color:rgba(255,255,255,0.35);">Reserved for your next property campaign. Contact us to list your property here.</p>
+                    <div class="prop-feats">
+                        <span class="prop-feat" style="background:rgba(201,168,76,0.1); color:rgba(201,168,76,0.7);">Coming Soon</span>
+                    </div>
+                    <div class="prop-action" style="border-top:1px solid rgba(255,255,255,0.08);">
+                        <a href="#contact" class="prop-cta" style="color:rgba(201,168,76,0.7);">Get Notified <i class="fas fa-arrow-right"></i></a>
+                        <span class="prop-status" style="background:rgba(201,168,76,0.1); color:rgba(201,168,76,0.8);">Upcoming</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Flyer / Advertisement Placeholders -->
+        <h3 style="font-family:'Playfair Display',serif; color:var(--navy); margin: 56px 0 8px; font-size:1.5rem;">
+            Promotional <span style="color:var(--gold);font-style:italic;">Flyers</span>
+        </h3>
+        <p style="color:var(--text-mid); font-size:0.9rem; margin-bottom:0;">
+            Our active property campaigns — scan QR codes on flyers or contact us directly to enquire about any listing.
+        </p>
+        <div class="flyer-grid">
+            <div class="flyer-card" style="height:auto; border:none; background:transparent; display:block; padding:0;">
+                <img src="adiva_flyer.jpg" alt="Adiva Residence Katampe – Triumph Real Estate"
+                     style="width:100%; height:auto; display:block; border-radius:12px; box-shadow:0 8px 32px rgba(13,17,64,0.18);">
+            </div>
+            <div class="flyer-card" style="height:auto; border:none; background:transparent; display:block; padding:0;">
+                <img src="stabug_flyer.jpg" alt="Stabug Golf Resort Estate – Triumph Real Estate"
+                     style="width:100%; height:auto; display:block; border-radius:12px; box-shadow:0 8px 32px rgba(13,17,64,0.18);">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     ASSOCIATES
+══════════════════════════════════════ -->
+<section id="associates">
+    <div class="container">
+        <div class="associates-header">
+            <span class="section-label">Our Network</span>
+            <h2 class="section-title">Trusted <span>Associates</span></h2>
+            <p class="section-sub" style="margin:14px auto 0; text-align:center;">
+                We collaborate with a network of reputable real estate and consulting firms across Nigeria to deliver the best outcomes for our clients.
+            </p>
+        </div>
+        <div class="associates-grid">
+            <div class="assoc-card">
+                <div class="assoc-icon"><i class="fas fa-building"></i></div>
+                <p class="assoc-name">Torah Homz</p>
+                <p class="assoc-tag">Real Estate Partner</p>
+            </div>
+            <div class="assoc-card">
+                <div class="assoc-icon"><i class="fas fa-briefcase"></i></div>
+                <p class="assoc-name">Sabi Consult</p>
+                <p class="assoc-tag">Business Consulting</p>
+            </div>
+            <div class="assoc-card">
+                <div class="assoc-icon"><i class="fas fa-home"></i></div>
+                <p class="assoc-name">Bravies Homz</p>
+                <p class="assoc-tag">Property Development</p>
+            </div>
+            <div class="assoc-card">
+                <div class="assoc-icon"><i class="fas fa-eye"></i></div>
+                <p class="assoc-name">Alluring View Ltd</p>
+                <p class="assoc-tag">Real Estate Agency</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     CONTACT
+══════════════════════════════════════ -->
+<section id="contact">
+    <div class="container">
+        <div class="contact-grid">
+            <!-- Left: Info -->
+            <div class="contact-header">
+                <span class="section-label" style="color:var(--gold-light);">Get in Touch</span>
+                <h2 class="section-title" style="color:var(--white);">Let's Find Your <span>Ideal Plot</span></h2>
+                <div class="gold-line"></div>
+                <p style="color:rgba(255,255,255,0.6); line-height:1.75; font-size:0.97rem;">
+                    Reach out to our team today. Whether you're buying your first plot or expanding your investment portfolio, we're ready to guide you every step of the way.
+                </p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-item-body">
+                            <p class="contact-item-label">Email</p>
+                            <a href="mailto:Triumphrealestatec@gmail.com" class="contact-item-val">Triumphrealestatec@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-item-body">
+                            <p class="contact-item-label">Phone / WhatsApp</p>
+                            <a href="tel:07044661773" class="contact-item-val">07044661773</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-item-body">
+                            <p class="contact-item-label">Office Address</p>
+                            <span class="contact-item-val">No. 5, Cluster B, Admiralty Estate,<br>Asokoro, Abuja</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-row">
+                    <a href="https://www.facebook.com/Triumph Real estate company" target="_blank" class="social-btn" title="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/Triumph-Real estate ltd" target="_blank" class="social-btn" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/2347044661773" target="_blank" class="social-btn" title="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right: Form -->
+            <div class="contact-form">
+                <h3 class="form-title">Send an Enquiry</h3>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Your full name">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" placeholder="08000000000">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label>I am interested in</label>
+                    <select>
+                        <option value="">— Select a property type —</option>
+                        <option>Residential Land / Plot</option>
+                        <option>Commercial Property</option>
+                        <option>Estate Housing</option>
+                        <option>Agricultural Land</option>
+                        <option>General Investment Advice</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea placeholder="Tell us what you're looking for — location preference, budget, or any questions..."></textarea>
+                </div>
+                <button class="form-submit" id="enquiry-btn" type="button" onclick="sendEnquiry()">
+                    <i class="fas fa-paper-plane" style="margin-right:8px;"></i> Send Enquiry
+                </button>
+                <p style="text-align:center; margin-top:12px; font-size:0.75rem; color:rgba(255,255,255,0.35);">
+                    <i class="fas fa-lock" style="margin-right:4px;"></i>
+                    Your enquiry goes directly to <span style="color:rgba(201,168,76,0.7);">Triumphrealestatec@gmail.com</span>
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="logo_header.png" alt="Triumph Real Estate Ltd">
+                <p>Triumph Real Estate Ltd is committed to delivering secure, high-value land and investment opportunities across Abuja — built on integrity, transparency, and trust.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#mission">Mission & Vision</a></li>
+                    <li><a href="#properties">Properties</a></li>
+                    <li><a href="#associates">Associates</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Associates</h4>
+                <ul>
+                    <li><a href="#">Torah Homz</a></li>
+                    <li><a href="#">Sabi Consult</a></li>
+                    <li><a href="#">Bravies Homz</a></li>
+                    <li><a href="#">Alluring View Ltd</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:07044661773">07044661773</a></li>
+                    <li><a href="mailto:Triumphrealestatec@gmail.com">Triumphrealestatec@gmail.com</a></li>
+                    <li><a href="#">No. 5 Cluster B, Admiralty Estate, Asokoro, Abuja</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 <span>Triumph Real Estate Ltd</span>. All Rights Reserved. &nbsp;|&nbsp; Abuja, Nigeria
+        </div>
+    </div>
+</footer>
+
+
+<!-- ══════════════════════════════════════
+     WHATSAPP FLOATING BUTTON
+══════════════════════════════════════ -->
+<div id="wa-float">
+    <div class="wa-menu" id="wa-menu">
+        <a href="https://wa.me/2347044661773?text=Hello%2C%20I%20am%20interested%20in%20a%20property%20from%20Triumph%20Real%20Estate" target="_blank" class="wa-menu-item">
+            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+        <a href="tel:07044661773" class="wa-menu-item">
+            <i class="fas fa-phone-alt"></i> Call: 07044661773
+        </a>
+    </div>
+    <button class="wa-btn" id="wa-toggle" aria-label="Contact via WhatsApp">
+        <i class="fab fa-whatsapp" id="wa-icon"></i>
+    </button>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     JAVASCRIPT
+══════════════════════════════════════ -->
+<script>
+// ── Sticky Header
+const header = document.getElementById('site-header');
+window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// ── Mobile Menu
+const hamburger = document.getElementById('hamburger');
+const mobileNav = document.getElementById('mobile-nav');
+hamburger.addEventListener('click', () => {
+    mobileNav.classList.toggle('open');
+    hamburger.innerHTML = mobileNav.classList.contains('open')
+        ? '<i class="fas fa-times"></i>'
+        : '<i class="fas fa-bars"></i>';
+});
+mobileNav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+        mobileNav.classList.remove('open');
+        hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+    });
+});
+
+// ── WhatsApp toggle
+const waBtn = document.getElementById('wa-toggle');
+const waMenu = document.getElementById('wa-menu');
+const waIcon = document.getElementById('wa-icon');
+waBtn.addEventListener('click', () => {
+    const open = waMenu.classList.toggle('open');
+    waIcon.className = open ? 'fas fa-times' : 'fab fa-whatsapp';
+    waBtn.style.background = open ? '#FF4444' : '#25D366';
+});
+document.addEventListener('click', (e) => {
+    if (!document.getElementById('wa-float').contains(e.target)) {
+        waMenu.classList.remove('open');
+        waIcon.className = 'fab fa-whatsapp';
+        waBtn.style.background = '#25D366';
+    }
+});
+
+// ── Send Enquiry via mailto
+function sendEnquiry() {
+    const name      = document.querySelector('.contact-form input[type="text"]').value.trim();
+    const phone     = document.querySelector('.contact-form input[type="tel"]').value.trim();
+    const email     = document.querySelector('.contact-form input[type="email"]').value.trim();
+    const interest  = document.querySelector('.contact-form select').value;
+    const message   = document.querySelector('.contact-form textarea').value.trim();
+
+    if (!name) { alert('Please enter your full name.'); return; }
+    if (!phone && !email) { alert('Please enter your phone number or email.'); return; }
+
+    const subject = encodeURIComponent('Property Enquiry from ' + (name || 'Website Visitor'));
+    const body = encodeURIComponent(
+        'Name: ' + name + '\n' +
+        'Phone: ' + (phone || 'Not provided') + '\n' +
+        'Email: ' + (email || 'Not provided') + '\n' +
+        'Interested in: ' + (interest || 'Not specified') + '\n\n' +
+        'Message:\n' + (message || 'No message provided.')
+    );
+
+    window.location.href = 'mailto:Triumphrealestatec@gmail.com?subject=' + subject + '&body=' + body;
+
+    // Show confirmation
+    const btn = document.getElementById('enquiry-btn');
+    btn.innerHTML = '<i class="fas fa-check" style="margin-right:8px;"></i> Enquiry Sent!';
+    btn.style.background = 'linear-gradient(135deg, #16a34a, #15803d)';
+    setTimeout(() => {
+        btn.innerHTML = '<i class="fas fa-paper-plane" style="margin-right:8px;"></i> Send Enquiry';
+        btn.style.background = '';
+    }, 4000);
+}
+
+// ── Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) {
+            e.preventDefault();
+            const offset = 80;
+            window.scrollTo({ top: target.offsetTop - offset, behavior: 'smooth' });
+        }
+    });
+});
+
+// ── Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+        if (e.isIntersecting) {
+            e.target.style.opacity = '1';
+            e.target.style.transform = 'translateY(0)';
+        }
+    });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.why-card, .prop-card, .mv-card, .assoc-card, .flyer-card').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(28px)';
+    el.style.transition = 'opacity 0.55s ease, transform 0.55s ease';
+    observer.observe(el);
+});
+</script>
+
+</body>
+</html>
